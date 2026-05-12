@@ -1,0 +1,14 @@
+{
+  "name": "rumahku",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=apps/web-admin",
+    "dev:mobile": "npm run start --workspace=apps/mobile-tenant",
+    "build:web": "npm run build --workspace=apps/web-admin",
+    "install:all": "npm install"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Rumahku Tenant",
+    "slug": "rumahku-tenant",
+    "scheme": "rumahku",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0E0E0E"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rumahku.tenant"
+    },
+    "android": {
+      "package": "com.rumahku.tenant",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0E0E0E"
+      },
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "5de31fcc-ff66-4f1b-b7e3-c6e44fe51bc3"
+      }
+    },
+    "owner": "alexandertiopan"
+  }
+}
